@@ -22,11 +22,11 @@ I am a **Master's student in Embedded Software** (Master 2 Logiciels pour les Sy
 **🌫️ [Air Quality Monitor](https://github.com/Saidus-G0F4/air-quality-monitor)** (in progress)
 ESP32 + SCD41 sensor over I2C. Firmware in C with ESP-IDF and FreeRTOS. The data goes to a Go server, InfluxDB and Grafana.
 
-**⏱️ Bare-metal stopwatch on STM32F407**
-GPIO driver written directly on the registers, without the HAL.
+**⏱️ [Bare-metal stopwatch on STM32F407](https://github.com/Saidus-G0F4/stm32f407-bare-metal-stopwatch)**
+GPIO driver written directly on the registers, without the HAL. Four 7-segment displays with multiplexing. Version 2 runs on the SysTick interrupt.
 
-**🚗 Autonomous rovers** (final-year project)
-STM32 board. Ultrasonic sensors with timer input capture, IMU over I2C, motors with PWM, MAVLink communication over UART.
+**🚗 [Autonomous rover](https://github.com/Saidus-G0F4/stm32-autonomous-rover)** (final-year project, team of two)
+STM32F103 + FreeRTOS (6 tasks, queues, mutexes). Ultrasonic sensors with timer input capture, IMU and compass over I2C, motors with PWM, A* path planning on a grid, MAVLink over UART.
 
 ## Right now
 
