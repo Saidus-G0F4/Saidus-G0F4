@@ -8,7 +8,7 @@ I am a **Master's student in Embedded Software** (Master 2 Logiciels pour les Sy
 
 ## What I work with
 
-- **Languages:** C (main language), Go
+- **Language:** C
 - **Microcontrollers:** STM32 (STM32F407), ESP32
 - **Low level:** register-level drivers (bare-metal), STM32 HAL
 - **Peripherals:** GPIO, timers (PWM, input capture), UART, SPI, I2C
