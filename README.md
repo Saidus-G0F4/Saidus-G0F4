@@ -31,5 +31,5 @@ STM32F103 + FreeRTOS (6 tasks, queues, mutexes). Ultrasonic sensors with timer i
 ## Right now
 
 - Writing the ESP32 firmware of the air quality monitor
-- Starting to learn C++ and Rust (using books!)
+- Starting to learn C++ and Rust (**using books!**)
 - Learning unit testing in C and CI with GitHub Actions
