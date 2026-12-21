@@ -2,18 +2,18 @@
 
 I am a **Master's student in Embedded Software** (Master 2 Logiciels pour les Systèmes Embarqués, Université de Bretagne Occidentale, Brest, France).
 
- **I am looking for a 6-month end-of-studies internship in embedded software / firmware, starting in March 2027.**
+**I am looking for a 6-month end-of-studies internship in embedded software / firmware, starting in March 2027.**
 
 said.zerrouki.pro333@gmail.com · Brest, France · open to moving anywhere in France
 
 ## What I work with
 
 - **Language:** C
-- **Microcontrollers:** STM32 (STM32F407), ESP32
+- **Microcontrollers:** STM32 (STM32F103, STM32F407), ESP32
 - **Low level:** register-level drivers (bare-metal), STM32 HAL
 - **Peripherals:** GPIO, timers (PWM, input capture), UART, SPI, I2C
 - **Real-time:** FreeRTOS, real-time scheduling (RM, EDF)
-- **Wireless:** BLE, Zigbee (IEEE 802.15.4)
+- **Communication:** MAVLink, Wi-Fi and UDP sockets on the ESP32
 - **Debug on target:** ST-Link, GDB
 - **Tools:** STM32CubeIDE, CubeMX, ESP-IDF, Git, Docker
 
