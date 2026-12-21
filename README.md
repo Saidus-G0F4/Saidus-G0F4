@@ -8,7 +8,7 @@ I am a **Master's student in Embedded Software** (Master 2 Logiciels pour les Sy
 
 ## What I work with
 
-- **Language:** C (currently learning C++ and Rust)
+- **Language:** C
 - **Microcontrollers:** STM32 (STM32F407), ESP32
 - **Low level:** register-level drivers (bare-metal), STM32 HAL
 - **Peripherals:** GPIO, timers (PWM, input capture), UART, SPI, I2C
@@ -31,5 +31,5 @@ STM32 board. Ultrasonic sensors with timer input capture, IMU over I2C, motors w
 ## Right now
 
 - Writing the ESP32 firmware of the air quality monitor
-- Learning C++ and Rust for embedded systems
+- Starting to learn C++ and Rust (with books)
 - Learning unit testing in C and CI with GitHub Actions
