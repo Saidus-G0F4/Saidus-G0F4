@@ -26,7 +26,7 @@ ESP32 + SCD41 sensor over I2C. Firmware in C with ESP-IDF and FreeRTOS. The data
 GPIO driver written directly on the registers, without the HAL. Four 7-segment displays with multiplexing. Version 2 runs on the SysTick interrupt.
 
 **[Autonomous rover](https://github.com/Saidus-G0F4/stm32-autonomous-rover)** (final-year project, team of two)
-STM32F103 + FreeRTOS (6 tasks, queues, mutexes). Ultrasonic sensors with timer input capture, IMU and compass over I2C, motors with PWM, A* path planning on a grid, MAVLink over UART.
+STM32F103 + FreeRTOS (6 tasks, queues, mutexes). Ultrasonic sensors with timer input capture, IMU and compass over I2C, motors with PWM, A* path planning on a grid. An ESP32 bridge sends MAVLink over Wi-Fi (UDP) so two rovers share their positions and obstacles.
 
 ## Right now
 
