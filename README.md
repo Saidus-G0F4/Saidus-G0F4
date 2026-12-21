@@ -1,10 +1,10 @@
-# Hi, I'm Saïd Zerrouki 👋
+# Hi, I'm Saïd Zerrouki
 
 I am a **Master's student in Embedded Software** (Master 2 Logiciels pour les Systèmes Embarqués, Université de Bretagne Occidentale, Brest, France).
 
  **I am looking for a 6-month end-of-studies internship in embedded software / firmware, starting in March 2027.**
 
- said.zerrouki.pro333@gmail.com · 📍 Brest, France · open to moving anywhere in France
+said.zerrouki.pro333@gmail.com · Brest, France · open to moving anywhere in France
 
 ## What I work with
 
