@@ -25,7 +25,7 @@ ESP32 + SCD41 sensor over I2C. Firmware in C with ESP-IDF and FreeRTOS. The data
 **⏱️ Bare-metal stopwatch on STM32F407**
 GPIO driver written directly on the registers, without the HAL.
 
-**🚗 Autonomous rovers** (final-year bachelor project)
+**🚗 Autonomous rovers** (final-year project)
 STM32 board. Ultrasonic sensors with timer input capture, IMU over I2C, motors with PWM, MAVLink communication over UART.
 
 ## Right now
