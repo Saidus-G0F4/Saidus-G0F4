@@ -2,9 +2,9 @@
 
 I am a **Master's student in Embedded Software** (Master 2 Logiciels pour les Systèmes Embarqués, Université de Bretagne Occidentale, Brest, France).
 
-🔎 **I am looking for a 6-month end-of-studies internship in embedded software / firmware, starting in March 2027.**
+ **I am looking for a 6-month end-of-studies internship in embedded software / firmware, starting in March 2027.**
 
-📫 said.zerrouki.pro333@gmail.com · 📍 Brest, France · open to moving anywhere in France
+ said.zerrouki.pro333@gmail.com · 📍 Brest, France · open to moving anywhere in France
 
 ## What I work with
 
@@ -19,17 +19,17 @@ I am a **Master's student in Embedded Software** (Master 2 Logiciels pour les Sy
 
 ## Projects
 
-**🌫️ [Air Quality Monitor](https://github.com/Saidus-G0F4/air-quality-monitor)** (in progress)
+** [Air Quality Monitor](https://github.com/Saidus-G0F4/air-quality-monitor)** (in progress)
 ESP32 + SCD41 sensor over I2C. Firmware in C with ESP-IDF and FreeRTOS. The data goes to a Go server, InfluxDB and Grafana.
 
-**⏱️ [Bare-metal stopwatch on STM32F407](https://github.com/Saidus-G0F4/stm32f407-bare-metal-stopwatch)**
+** [Bare-metal stopwatch on STM32F407](https://github.com/Saidus-G0F4/stm32f407-bare-metal-stopwatch)**
 GPIO driver written directly on the registers, without the HAL. Four 7-segment displays with multiplexing. Version 2 runs on the SysTick interrupt.
 
-**🚗 [Autonomous rover](https://github.com/Saidus-G0F4/stm32-autonomous-rover)** (final-year project, team of two)
+** [Autonomous rover](https://github.com/Saidus-G0F4/stm32-autonomous-rover)** (final-year project, team of two)
 STM32F103 + FreeRTOS (6 tasks, queues, mutexes). Ultrasonic sensors with timer input capture, IMU and compass over I2C, motors with PWM, A* path planning on a grid, MAVLink over UART.
 
 ## Right now
 
 - Writing the ESP32 firmware of the air quality monitor
-- Starting to learn C++ and Rust (with books)
+- Starting to learn C++ and Rust (using books!)
 - Learning unit testing in C and CI with GitHub Actions
