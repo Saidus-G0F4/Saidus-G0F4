@@ -2,7 +2,7 @@
 
 I am a **Master's student in Embedded Software** (Master 2 Logiciels pour les Systèmes Embarqués, Université de Bretagne Occidentale, Brest, France).
 
-**I am looking for a 6-month end-of-studies internship in embedded software / firmware, starting in March 2027.**
+**I am looking for a 4 to 6 month end-of-studies internship in embedded software / firmware, starting in March 2027.**
 
 Email: said.zerrouki.pro333@gmail.com
 
